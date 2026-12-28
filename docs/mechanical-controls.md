@@ -97,6 +97,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Selection jaw | Select a range of actual editable text with the pointer or keyboard. The brass jaws track selection length, enabling an exact local copy or a selection-only uppercase transformation. | vesper-selection-jaw | start, end, text, selected, copied (on success) |
 | Replace shuttle | Find literal text, replace the first or every case-sensitive match, and undo the last actual edit. An empty search or unsuccessful match never changes source. | vesper-replace-shuttle | source, match, replacement, count, changed |
 | Validation tower | Review a three-field local form. The illuminated marker reflects the number of valid fields; error-summary links focus the precise invalid field, and correcting it updates the summary. | vesper-validation-tower | valid, errors: object, record (only valid) |
+| Paged latches | Select genuine records on different pages. The physical latches reflect only the visible page; selections remain conserved when navigating, and select-page and clear-all have distinct scopes. | vesper-paged-latches | page, selected: string array, visible: string array |
+| Typeahead rail | Choose a specimen with a native single-select listbox using pointer, arrows or built-in letter search. The brass optical cursor follows the selected record and the actual value is exposed. | vesper-typeahead-rail | selected, index |
+| Inspection tooltip | Inspect a short contextual explanation on mouse hover or keyboard focus. Escape dismisses it without removing focus; touch or explicit click toggles it, with no modal or unrelated action. | vesper-inspection-tooltip | open, reason |
 
 ## Example: receive a local measurement
 
