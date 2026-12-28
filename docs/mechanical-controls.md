@@ -109,6 +109,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Aspect clamp | Set real image-frame dimensions with an optional aspect lock. Changing either dimension with the lock engaged preserves the chosen ratio to the nearest pixel; unlocked adjustments are independent. | vesper-aspect-clamp | width, height, locked, ratio, valid |
 | Paper wrap | Change actual CSS white-space behavior for editable specimen text, preserving spaces and line breaks where selected. A fixed-width viewport exposes genuine wrap and overflow differences without modifying the source. | vesper-paper-wrap | mode, text, width, overflowing |
 | Date imprint | Format an actual selected calendar date in short, medium, long or full styles using the chosen locale. UTC preserves the calendar day independent of browser timezone; invalid date clears the imprint. | vesper-date-imprint | valid, date, style, locale, formatted, copied (on success) |
+| Middle shutter | Shorten a displayed label to a bounded number of graphemes while retaining its start, end, or both. The original text is preserved and the full label can be revealed without altering the saved limit. | vesper-middle-shutter | original, displayed, limit, placement, expanded, graphemes |
+| Grapheme reservoir | Count user-perceived characters with actual Unicode grapheme segmentation rather than bytes or code units. Adjust the budget and explicitly trim to its boundary without splitting an emoji sequence; undo restores the exact previous text. | vesper-grapheme-reservoir | graphemes, budget, remaining, text |
+| Record elevator | Jump to a named record inside a real bounded scrollable list, with keyboard or native selection. Direct scrolling synchronizes the nearest record and the mechanical lift without changing record order. | vesper-record-elevator | index, selected, scrollTop |
 
 ## Example: receive a local measurement
 
