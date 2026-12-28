@@ -1,0 +1,19 @@
+name: Interaction issue
+description: Report a reproducible problem with an actual UI control.
+title: "[Control] "
+body:
+  - type: input
+    attributes:
+      label: Control name
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps and expected versus actual state
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser, device and motion settings
+    validations:
+      required: true
