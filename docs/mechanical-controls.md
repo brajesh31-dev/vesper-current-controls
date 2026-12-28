@@ -88,6 +88,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Spring joystick | Pointer axes with circular bound/dead zone, focused arrows, release/blur/Escape neutral | vesper-spring-joystick | x, y, active (local demonstration only) |
 | Swipe tray | Art swipe reveals actions only, explicit local archive, Keep/Escape close, Undo | vesper-swipe-tray | open, archived, record |
 | Snap ruler | Art cursor drag, increment1/5/10, bounded numeric input and keys, reset | vesper-snap-ruler | position, increment |
+| Page-size booth | Change page length while retaining old first record in visible page; bounded navigation | vesper-page-size-booth | page, pageSize, total, startIndex, items |
+| Text press | Actual CSS line clamp 1–4, expanded text keeps limit, reset | vesper-text-press | expanded, lineLimit |
+| Weekday wheel | Inclusive UTC calendar weekday count; optional single excluded date, bounded and validated | vesper-weekday-wheel | valid, start, end, exclude, businessDays, calendarDays, excluded |
 
 ## Example: receive a local measurement
 
