@@ -106,6 +106,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Line guide | Navigate actual lines of an editable multiline note. The marker follows the caret, and the chosen line can be selected without altering its characters. Empty lines count; go-to-line is bounded to the current text. | vesper-line-guide | line, total, text, selected |
 | Parameter coupler | Compose a local URL query with two named fields using actual URLSearchParams encoding. Empty values are optional, duplicate keys remain distinct, and the exact query can be copied without opening or sending it. | vesper-parameter-coupler | query, entries: array, valid, copied (on success) |
 | Notation wheel | Format a finite local number in decimal, compact, scientific or engineering notation. Choose precision and locale; the underlying value remains unchanged and invalid input clears the display. | vesper-notation-wheel | valid, value, notation, locale, digits, formatted |
+| Aspect clamp | Set real image-frame dimensions with an optional aspect lock. Changing either dimension with the lock engaged preserves the chosen ratio to the nearest pixel; unlocked adjustments are independent. | vesper-aspect-clamp | width, height, locked, ratio, valid |
+| Paper wrap | Change actual CSS white-space behavior for editable specimen text, preserving spaces and line breaks where selected. A fixed-width viewport exposes genuine wrap and overflow differences without modifying the source. | vesper-paper-wrap | mode, text, width, overflowing |
+| Date imprint | Format an actual selected calendar date in short, medium, long or full styles using the chosen locale. UTC preserves the calendar day independent of browser timezone; invalid date clears the imprint. | vesper-date-imprint | valid, date, style, locale, formatted, copied (on success) |
 
 ## Example: receive a local measurement
 
