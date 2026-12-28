@@ -181,6 +181,7 @@ These modules are individually usable with no build step. Import the matching ES
 | Rolling lens | Slide a three-reading window over six independent signed measurements. The optical carriage follows the exact selected values; previous and next are bounded and the moving average is computed and copyable. | vesper-rolling-lens | values, start, window, mean |
 | Union clamp | Adjust two bounded intervals independently. Engraved jaws mark both ranges, overlap is counted only once, and the real merged intervals and total covered length can be copied as JSON. Crossed endpoints are clamped. | vesper-union-clamp | intervalA, intervalB, union, length |
 | Factor engine | Enter an integer from two to 625 and examine its exact prime decomposition. Each distinct prime appears on an illustrated gear with its exponent. Verified multiplication restores the original integer; prime input stays one gear. | vesper-factor-engine | value, factors, product, isPrime |
+| Calibration cassette | Edit three independent local calibration settings under a shared budget of 100. A real draft stays separate from committed values; applying seats the layered cartridge, discard restores the committed state, undo and redo restore exact snapshots, and copying always yields the committed configuration. | vesper-calibration-cassette | action, draft, committed, valid, dirty, canUndo, canRedo |
 
 ## Example: receive a local measurement
 
