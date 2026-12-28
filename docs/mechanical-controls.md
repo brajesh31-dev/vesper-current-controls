@@ -133,6 +133,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Indent press | Indent or outdent the selected complete lines in an editable local text area. The selected width is explicit; Undo restores both exact prior text and selection. Unselected lines remain unchanged. | vesper-indent-press | text, indentation, selectionStart, selectionEnd |
 | Font specimen | Preview actual system serif, sans-serif or monospace typography with independent weight and size. All choices apply to the exact editable specimen; no external fonts are downloaded. | vesper-font-specimen | family, weight, size, text |
 | Autosize spring | Let a real editable text area grow with its content between a bounded minimum and maximum height. Disable automatic sizing to hold its current height; re-enabling recalculates without changing the text. | vesper-autosize-spring | auto, height, text, overflow |
+| Page jumper | Navigate a longer sample collection with first/last, adjacent pages and direct numeric entry. The actual records change with the selected page and the compact pagination keeps the current page visible without inventing unseen records. | vesper-page-jumper | page, totalPages, items |
+| Date preset drum | Choose a reference calendar date, then derive offsets of one day, seven days or one calendar month. The actual target date uses UTC calendar arithmetic and clamps month-end day numbers instead of rolling into the next month. | vesper-date-preset-drum | valid, reference, preset, target |
+| Sort priority arm | Sort actual sample records with two independent ordered keys, including ascending or descending quantity. Ties retain their original order; choose a distinct secondary key or none and restore the original table. | vesper-sort-priority-arm | primary, secondary, descending, sorted: string array |
 
 ## Example: receive a local measurement
 
