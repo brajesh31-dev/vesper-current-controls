@@ -115,6 +115,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Comparison rack | Select two distinct sample records and compare their actual mass, count and material. Differences are signed relative to the first record; swap reverses the comparison without changing the data. | vesper-comparison-rack | left, right, differences, valid |
 | Type caliper | Adjust actual CSS letter spacing and word spacing independently, including slight negative tracking. The illustrated caliper shifts with tracking while the editable specimen remains unchanged. | vesper-type-caliper | letterSpacing, wordSpacing, text |
 | Entity press | Preview HTML entity encoding for literal text and copy the exact encoded value. The preview is always rendered as plain text; no markup is interpreted or executed. The original text remains editable. | vesper-entity-press | original, encoded, copied (on success) |
+| Delta counter | Compare an original and revised nonnegative quantity, with a signed absolute change and real percentage change. A zero original has no defined relative change; swapping reverses the comparison. | vesper-delta-counter | valid, original, revised, difference, percent |
+| Interval coupler | Compare two independent non-crossing numeric intervals. The overlap is a genuine intersection, including a touching endpoint; the two original intervals always remain intact. | vesper-interval-coupler | a, b, intersection, length |
+| Affix fold | Add an explicit prefix and suffix to each source line, with empty lines optionally preserved unmodified. Review and copy the actual resulting text without modifying the original. | vesper-affix-fold | source, prefix, suffix, output, copied (on success) |
 
 ## Example: receive a local measurement
 
