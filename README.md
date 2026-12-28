@@ -49,6 +49,6 @@ All stateful interactions are real within the demo: reset, undo, selection, nume
 - Static and live browser tests, mobile verification prior to release.
 - Individually usable and umbrella distribution verified before publication.
 
-Run the source suite with `node --test tests/source.test.mjs`.
+Run all source checks with `node --test tests/*.test.mjs`. See [package distribution and release gates](docs/package-distribution.md) for local package source preparation and proposed short install names.
 
 See [contributing](CONTRIBUTING.md), [security](SECURITY.md), [artwork notice](NOTICE.md) and [MIT license](LICENSE).
