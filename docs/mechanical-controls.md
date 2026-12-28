@@ -70,6 +70,12 @@ These modules are individually usable with no build step. Import the matching ES
 | Grouping rail | Radio grouping by material/status/unified; stable membership | vesper-grouping-rail | groupBy, groups |
 | Rounding dial | Decimal slider and direction; signed finite value; reset | vesper-rounding-dial | valid, input, decimals, mode, result, formatted |
 | Swatch fan | Select/edit color token, exact CSS copy, reset | vesper-swatch-fan | name, color, css, colors |
+| Identifier stencil | Local ASCII normalization, separator choice, copy/reset | vesper-identifier-stencil | title, separator, identifier, valid |
+| Duration wheel | Whole seconds; actual clock/minutes/ISO formatting; restore | vesper-duration-wheel | valid, seconds, format, formatted |
+| State plunger | Physical press cycles null/true/false, radio direct choice, left/Home/End | vesper-state-plunger | answer, state |
+| Line cassette | Join actual source lines with delimiter, preserve/skip empties, reset | vesper-line-cassette | delimiter, skipEmpty, lines, result |
+| Spacing caliper | Actual CSS row/column gaps, linked or independent, reset | vesper-spacing-caliper | rowGap, columnGap, linked |
+| Slide orientation | Actual reversible CSS rotation and independent mirror booleans | vesper-slide-orientation | angle, mirrorHorizontal, mirrorVertical |
 
 ## Example: receive a local measurement
 
