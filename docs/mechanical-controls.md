@@ -163,6 +163,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Sticky bracket | Slide an actual sticky header within a bounded scroll specimen. Select a top offset or disable sticking; the physical bracket follows real scrolling and returns to its initial position. | vesper-sticky-bracket | enabled, offset, scrollTop, observedTop |
 | Detent quantizer | Convert a raw signed quantity into the nearest, lower or upper multiple of a chosen positive step. The pointer moves to the resulting quantized value; source and signed rounding error remain visible. | vesper-detent-quantizer | raw, step, method, value, error |
 | Radix register | Enter a bounded nonnegative decimal integer, then read its real binary, octal, decimal or hexadecimal representation. Switching base preserves the same number; the register and copy value show the exact converted digits. | vesper-radix-register | value, base, digits, valid |
+| Underline press | Choose real underline style and thickness, adjust its offset and ink color on editable specimen text, then copy the exact declarations. The copper bar moves to track the selected offset. | vesper-underline-press | text, style, thickness, offset, color |
+| Distribution rail | Enter five independent measurements, then read the actual median, range and population standard deviation. Weight tokens move to each value on the bounded number line; repeated values remain separate observations. | vesper-distribution-rail | values, median, range, populationSD, valid |
+| Inset shuttle | Move a real absolutely positioned specimen by selecting a reference corner and independent horizontal and vertical inset distances. Native range and keyboard controls preserve the reference; copy the exact applied CSS. | vesper-inset-shuttle | corner, horizontal, vertical, css |
 
 ## Example: receive a local measurement
 
