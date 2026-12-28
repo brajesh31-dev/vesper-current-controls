@@ -34,6 +34,13 @@ test('Package candidate source includes exact independent modules, all subpath e
       assert.deepEqual(await readFile(join(individual,'NOTICE.md')), await readFile(new URL('NOTICE.md',root)));
     }
     if (files.length !== 233) await assert.rejects(preparePackages(join(temp,'release'),{release:true}), /requires all 233/);
+    else {
+      const release = await preparePackages(join(temp,'release'),{release:true});
+      assert.deepEqual(release, {components:233,packageDirectories:234,releaseCandidate:true});
+      const inventory = JSON.parse(await readFile(join(temp,'release','catalog.json'),'utf8'));
+      assert.equal(inventory.controls.length,233);
+      assert.equal(inventory.releaseCandidate,true);
+    }
     await assert.rejects(preparePackages(dir), /EEXIST/);
   } finally { await rm(temp,{recursive:true,force:true}); }
 });
