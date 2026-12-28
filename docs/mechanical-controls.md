@@ -34,6 +34,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Pendulum motion | Choose timing/easing, play/stop explicit preview or skip | vesper-pendulum-motion | duration in ms, easing, reduced, status |
 | Recurrence plate | Select weekday pattern and start date, calculate next four dates locally | vesper-recurrence-plate | weekdays, start or null, dates |
 | Threshold filter | Filter supplied local readings with inclusive numeric comparison | vesper-threshold-filter | threshold, relation, readings |
+| Lookup tag | Filter, keyboard or pointer select a specimen, clear | vesper-lookup-tag | selected or null |
+| Register edit | Edit sample quantities, save validated draft or discard | vesper-register-edit | saved, draft or null, dirty |
+| Trace nib | Draw local pointer/keyboard strokes; undo or clear | vesper-trace-nib | strokes: arrays of canvas x/y points |
 
 ## Example: receive a local measurement
 
