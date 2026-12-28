@@ -169,6 +169,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Column balance tray | Set the column count and gap of an actual flowing text specimen. The dividing blade travels across the rack as the gap changes; reset and copy preserve the exact CSS. | vesper-column-balance-tray | columns, gap, css |
 | Perspective hinge | Tilt the illustrated hinged plate through signed angles and change actual perspective distance. The specimen has a true 3D rotation about its hinge; reverse, flatten and copy the resulting declarations. | vesper-perspective-hinge | angle, distance, css |
 | Writing tablet | Switch an editable inscription between horizontal and vertical writing modes, independently select mixed or upright glyph orientation. The illustrated print carriage rotates with the true text layout. | vesper-writing-tablet | text, writingMode, orientation, css |
+| Layer register | Choose a specimen and bring it forward or backward in the actual overlapping layer stack. The physical cartridges have real CSS z-index values; restore order or copy the exact index map. | vesper-layer-register | order, indices, selected |
+| Slice ruler | Select a bounded start and exclusive end in editable text and extract a real Unicode grapheme range without splitting emoji or combining marks. The copper bracket tracks the actual selected span; copy or reset. | vesper-slice-ruler | text, start, end, selection |
+| Chromatic mixer | Blend two selected colors with an exact weighted interpolation in encoded sRGB channels. The optical filter visibly shifts between the endpoints, swap preserves the mixture, and copy yields the computed hex color. | vesper-chromatic-mixer | first, second, weight, hex |
 
 ## Example: receive a local measurement
 
