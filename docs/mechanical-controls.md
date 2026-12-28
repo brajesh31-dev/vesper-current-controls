@@ -127,6 +127,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Shadow lamp | Adjust horizontal and vertical shadow offsets, blur and inset mode on a real CSS specimen. Inspect and copy the exact declaration; resetting restores the original light study. | vesper-shadow-lamp | x, y, blur, inset, css, copied (on success) |
 | HSL roulette | Adjust hue directly by dragging the illustrated inner wheel or using native range controls. Independent saturation and lightness update a real HSL specimen and exact CSS color value. | vesper-hsl-roulette | hue, saturation, lightness, css, copied (on success) |
 | Dual dock | Move either of two reusable specimen capsules to a named dock. Assigning an occupied dock swaps the prior capsule to its former location, or releases it to the bench. Pointer drag and explicit accessible buttons share the same state; undo restores the previous assignment. | vesper-dual-dock | left, right, selected, bench |
+| Direction tablet | Change the actual text direction of a mixed-language specimen and independently choose logical start, center or end alignment. Auto direction follows the first strong character; source text is never reordered. | vesper-direction-tablet | direction, alignment, text |
+| Storage scale | Convert a nonnegative byte count to decimal SI or binary IEC storage units using their correct bases. Auto chooses the largest supported unit, and explicit units keep the original byte count intact. | vesper-storage-scale | valid, bytes, system, unit, converted |
+| Shift clock | Calculate the real duration between two local clock times. For overnight shifts, explicitly add the next calendar day; subtract an optional break, reject impossible order or break, and preserve both entered times. | vesper-shift-clock | valid, start, end, overnight, breakMinutes, durationMinutes, netMinutes |
 
 ## Example: receive a local measurement
 
