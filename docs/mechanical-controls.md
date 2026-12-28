@@ -118,6 +118,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Delta counter | Compare an original and revised nonnegative quantity, with a signed absolute change and real percentage change. A zero original has no defined relative change; swapping reverses the comparison. | vesper-delta-counter | valid, original, revised, difference, percent |
 | Interval coupler | Compare two independent non-crossing numeric intervals. The overlap is a genuine intersection, including a touching endpoint; the two original intervals always remain intact. | vesper-interval-coupler | a, b, intersection, length |
 | Affix fold | Add an explicit prefix and suffix to each source line, with empty lines optionally preserved unmodified. Review and copy the actual resulting text without modifying the original. | vesper-affix-fold | source, prefix, suffix, output, copied (on success) |
+| Filter lens | Choose grayscale, sepia, saturation or brightness and adjust actual CSS filter strength on a colored specimen. Compare the source by bypassing the active filter without losing its setting. | vesper-filter-lens | filter, intensity, bypass, css |
+| Prerequisite sockets | Enable local preparation steps with an actual prerequisite relationship. Calibration selects Inspection if needed; removing Inspection clears Calibration but keeps independent Documentation untouched. | vesper-prerequisite-sockets | inspection, calibration, documentation |
+| Column carriage | Move an actual selected table column left or right using keyboard-accessible controls. Headers and each corresponding row value keep their identity; the order can be restored without changing data. | vesper-column-carriage | order: string array, selected |
 
 ## Example: receive a local measurement
 
