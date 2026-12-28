@@ -9,7 +9,7 @@ export class VesperChargeInterlock extends HTMLElement {
     .ring{position:absolute;width:155px;height:155px;pointer-events:none;border:1px dashed #6c8f8c;border-radius:50%;background:conic-gradient(#26a5a1 calc(var(--p)*1turn),transparent 0);mask:radial-gradient(transparent 65%,#000 66%);transform:rotate(-90deg)}
     .shards{position:absolute;width:195px;height:195px;object-fit:contain;pointer-events:none;opacity:calc(var(--p)*.8);transform:rotate(calc(var(--p)*60deg)) scale(calc(1.8 - var(--p)*.8));transition:opacity .22s}
     button.arm{width:142px;height:142px;padding:0;position:relative;background:#202629;border:3px solid #436365;border-radius:50%;box-shadow:0 5px 0 #13191a;cursor:pointer;touch-action:none;color:white;display:grid;place-items:center}
-    .core{width:85%;height:85%;object-fit:contain;pointer-events:none;transform:rotate(calc(var(--p)*180deg)) scale(calc(.7 + var(--p)*.32));transition:filter .22s;filter:drop-shadow(0 0 calc(var(--p)*16px) #57cdd1)}
+    .core{width:85%;height:85%;object-fit:contain;pointer-events:none;transform:rotate(calc(var(--p)*180deg)) scale(calc(.86 + var(--p)*.22));transition:filter .22s;filter:drop-shadow(0 0 calc(var(--p)*16px) #57cdd1)}
     .field[data-done] .arm{border-color:#ca6242;box-shadow:0 0 28px #e35e4080}
     .field[data-done] .shards{opacity:1;transform:scale(1.22) rotate(30deg)}
     .label{text-align:center;display:block;margin:0 auto 8px;font-size:12px;letter-spacing:.08em}
