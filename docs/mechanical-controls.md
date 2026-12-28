@@ -79,6 +79,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Chart brush | Drag/keyboard moves conserved interval; native endpoints; actual subset/mean | vesper-chart-brush | start, end, samples, mean |
 | Slide carousel | Swipe art or native controls, actual note/position, bounded and reversible | vesper-slide-carousel | index, label, note |
 | Format magazine | Roving toolbar focus, click/Space activate one actual format, reset | vesper-format-magazine | mode, text |
+| Tab dock | Native tab semantics, arrows, Delete, close/restore exact position; reset | vesper-tab-dock | open, active, canRestore |
+| JSON lens | Parse local object/array, choose path to depth2, typed exact preview | vesper-json-lens | valid, path, value, type or message |
+| Note popover | Native light-dismiss contextual note, Escape, pin/unpin local state | vesper-note-popover | open, pinned |
 
 ## Example: receive a local measurement
 
