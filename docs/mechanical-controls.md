@@ -85,6 +85,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Workslot rail | Valid contiguous slots, unavailable time excluded, drag/keyboard start and length, reset | vesper-workslot-rail | start, end, duration, available |
 | Blend plate | Actual alpha and CSS blend mode using independent original raster layers | vesper-blend-plate | opacity, mode |
 | Record drawer | Illustrated handle/row button expand associated actual detail row, multiple open, close all | vesper-record-drawer | open: ordered specimen names |
+| Spring joystick | Pointer axes with circular bound/dead zone, focused arrows, release/blur/Escape neutral | vesper-spring-joystick | x, y, active (local demonstration only) |
+| Swipe tray | Art swipe reveals actions only, explicit local archive, Keep/Escape close, Undo | vesper-swipe-tray | open, archived, record |
+| Snap ruler | Art cursor drag, increment1/5/10, bounded numeric input and keys, reset | vesper-snap-ruler | position, increment |
 
 ## Example: receive a local measurement
 
