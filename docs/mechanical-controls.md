@@ -166,6 +166,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Underline press | Choose real underline style and thickness, adjust its offset and ink color on editable specimen text, then copy the exact declarations. The copper bar moves to track the selected offset. | vesper-underline-press | text, style, thickness, offset, color |
 | Distribution rail | Enter five independent measurements, then read the actual median, range and population standard deviation. Weight tokens move to each value on the bounded number line; repeated values remain separate observations. | vesper-distribution-rail | values, median, range, populationSD, valid |
 | Inset shuttle | Move a real absolutely positioned specimen by selecting a reference corner and independent horizontal and vertical inset distances. Native range and keyboard controls preserve the reference; copy the exact applied CSS. | vesper-inset-shuttle | corner, horizontal, vertical, css |
+| Column balance tray | Set the column count and gap of an actual flowing text specimen. The dividing blade travels across the rack as the gap changes; reset and copy preserve the exact CSS. | vesper-column-balance-tray | columns, gap, css |
+| Perspective hinge | Tilt the illustrated hinged plate through signed angles and change actual perspective distance. The specimen has a true 3D rotation about its hinge; reverse, flatten and copy the resulting declarations. | vesper-perspective-hinge | angle, distance, css |
+| Writing tablet | Switch an editable inscription between horizontal and vertical writing modes, independently select mixed or upright glyph orientation. The illustrated print carriage rotates with the true text layout. | vesper-writing-tablet | text, writingMode, orientation, css |
 
 ## Example: receive a local measurement
 
