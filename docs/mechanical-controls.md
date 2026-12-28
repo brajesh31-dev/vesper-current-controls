@@ -121,6 +121,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Filter lens | Choose grayscale, sepia, saturation or brightness and adjust actual CSS filter strength on a colored specimen. Compare the source by bypassing the active filter without losing its setting. | vesper-filter-lens | filter, intensity, bypass, css |
 | Prerequisite sockets | Enable local preparation steps with an actual prerequisite relationship. Calibration selects Inspection if needed; removing Inspection clears Calibration but keeps independent Documentation untouched. | vesper-prerequisite-sockets | inspection, calibration, documentation |
 | Column carriage | Move an actual selected table column left or right using keyboard-accessible controls. Headers and each corresponding row value keep their identity; the order can be restored without changing data. | vesper-column-carriage | order: string array, selected |
+| Rating distributor | Edit a five-bin rating count distribution and compute the actual mean weighted by votes. Each bin stays independent; zero total has no average and invalid counts are rejected. | vesper-rating-distributor | valid, counts, total, mean |
+| Corner jaw | Adjust each actual CSS corner radius separately, or link all four corners. The preview is a real styled sample; the exact four-value CSS declaration updates and can be copied. | vesper-corner-jaw | corners: number array, linked, css, copied (on success) |
+| JSON format drum | Parse a local JSON specimen, then format it with compact, two-space, four-space or tab indentation. Invalid input clears the output; successful output uses a real JSON serializer and can be copied. | vesper-json-format-drum | valid, source, indentation, formatted, copied (on success) |
 
 ## Example: receive a local measurement
 
