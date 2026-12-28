@@ -103,6 +103,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Grid range socket | Select a rectangular range of actual sample cells, with Shift-click or Shift-arrow extension. Focus moves independently with unmodified arrows; selection, bounds and clear remain explicit. | vesper-grid-range-socket | anchor, endpoint, cells: string array |
 | Filename die | Compose a local file name with an explicit extension. Reject empty names, path separators and common reserved device names rather than silently changing the input. Copy the exact proposed name; no file is written. | vesper-filename-die | valid, filename, extension, copied (on success) |
 | Gradient stop rail | Set two actual gradient colors and their ordered stop positions. Drag native ranges, inspect the real CSS preview and copy the exact declaration. Crossing is constrained without changing the other color. | vesper-gradient-stop-rail | left, right, leftColor, rightColor, css, copied (on success) |
+| Line guide | Navigate actual lines of an editable multiline note. The marker follows the caret, and the chosen line can be selected without altering its characters. Empty lines count; go-to-line is bounded to the current text. | vesper-line-guide | line, total, text, selected |
+| Parameter coupler | Compose a local URL query with two named fields using actual URLSearchParams encoding. Empty values are optional, duplicate keys remain distinct, and the exact query can be copied without opening or sending it. | vesper-parameter-coupler | query, entries: array, valid, copied (on success) |
+| Notation wheel | Format a finite local number in decimal, compact, scientific or engineering notation. Choose precision and locale; the underlying value remains unchanged and invalid input clears the display. | vesper-notation-wheel | valid, value, notation, locale, digits, formatted |
 
 ## Example: receive a local measurement
 
