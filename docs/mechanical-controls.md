@@ -100,6 +100,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Paged latches | Select genuine records on different pages. The physical latches reflect only the visible page; selections remain conserved when navigating, and select-page and clear-all have distinct scopes. | vesper-paged-latches | page, selected: string array, visible: string array |
 | Typeahead rail | Choose a specimen with a native single-select listbox using pointer, arrows or built-in letter search. The brass optical cursor follows the selected record and the actual value is exposed. | vesper-typeahead-rail | selected, index |
 | Inspection tooltip | Inspect a short contextual explanation on mouse hover or keyboard focus. Escape dismisses it without removing focus; touch or explicit click toggles it, with no modal or unrelated action. | vesper-inspection-tooltip | open, reason |
+| Grid range socket | Select a rectangular range of actual sample cells, with Shift-click or Shift-arrow extension. Focus moves independently with unmodified arrows; selection, bounds and clear remain explicit. | vesper-grid-range-socket | anchor, endpoint, cells: string array |
+| Filename die | Compose a local file name with an explicit extension. Reject empty names, path separators and common reserved device names rather than silently changing the input. Copy the exact proposed name; no file is written. | vesper-filename-die | valid, filename, extension, copied (on success) |
+| Gradient stop rail | Set two actual gradient colors and their ordered stop positions. Drag native ranges, inspect the real CSS preview and copy the exact declaration. Crossing is constrained without changing the other color. | vesper-gradient-stop-rail | left, right, leftColor, rightColor, css, copied (on success) |
 
 ## Example: receive a local measurement
 
