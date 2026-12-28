@@ -1,0 +1,16 @@
+# Vesper Current Controls
+
+Original mechanical web components authored for Brajesh Kumar's Vesper Current collection.
+Canonical repository: https://github.com/brajesh31-dev/vesper-current-controls
+Gallery: https://brajesh31-dev.github.io/vesper-current-controls/
+
+## Integration
+- Every controls/*.mjs file is a standalone browser ES module; importing it registers the prefixed custom element.
+- Original WebP layers are embedded; there are no runtime package or external image dependencies.
+- Use docs/catalog.md or node scripts/control-catalog.mjs --json to discover literal element and event contracts.
+- Use native inputs and explicit local-state events. Never infer remote system authority from a demonstration.
+- Preserve labels, focus, bounds, and reduced-motion behavior.
+- Package names in docs/package-distribution.md are proposed until registry verification.
+
+## Verification
+Run node --test tests/*.test.mjs. Follow docs/testing.md and docs/package-distribution.md for the remaining independent release gates.
