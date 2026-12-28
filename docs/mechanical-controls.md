@@ -124,6 +124,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Rating distributor | Edit a five-bin rating count distribution and compute the actual mean weighted by votes. Each bin stays independent; zero total has no average and invalid counts are rejected. | vesper-rating-distributor | valid, counts, total, mean |
 | Corner jaw | Adjust each actual CSS corner radius separately, or link all four corners. The preview is a real styled sample; the exact four-value CSS declaration updates and can be copied. | vesper-corner-jaw | corners: number array, linked, css, copied (on success) |
 | JSON format drum | Parse a local JSON specimen, then format it with compact, two-space, four-space or tab indentation. Invalid input clears the output; successful output uses a real JSON serializer and can be copied. | vesper-json-format-drum | valid, source, indentation, formatted, copied (on success) |
+| Shadow lamp | Adjust horizontal and vertical shadow offsets, blur and inset mode on a real CSS specimen. Inspect and copy the exact declaration; resetting restores the original light study. | vesper-shadow-lamp | x, y, blur, inset, css, copied (on success) |
+| HSL roulette | Adjust hue directly by dragging the illustrated inner wheel or using native range controls. Independent saturation and lightness update a real HSL specimen and exact CSS color value. | vesper-hsl-roulette | hue, saturation, lightness, css, copied (on success) |
+| Dual dock | Move either of two reusable specimen capsules to a named dock. Assigning an occupied dock swaps the prior capsule to its former location, or releases it to the bench. Pointer drag and explicit accessible buttons share the same state; undo restores the previous assignment. | vesper-dual-dock | left, right, selected, bench |
 
 ## Example: receive a local measurement
 
