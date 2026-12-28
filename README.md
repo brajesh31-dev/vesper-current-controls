@@ -11,7 +11,24 @@ A hand-inked magnetic energy workshop with original turquoise, copper and vermil
 - Searchable, categorized living gallery with bounded controls, input validation, reversible actions and real local file operations.
 - GitHub Actions source checking and GitHub Pages deployment.
 
-**Development target: 233 distinct controls.** This is an in-progress library; the live gallery lists only currently implemented controls. The package install and registry release gate is separate from a working Pages deployment.
+**233 distinct implemented controls · 387 original WebP artwork layers · zero runtime dependencies.** The source collection is complete. Release validation and registry publication are separate gates; check the [release checklist](docs/package-distribution.md) for current distribution status.
+
+## Contents
+
+- [Quick start](#quick-start)
+- [Full control catalog](docs/catalog.md)
+- [Architecture](#architecture)
+- [Quality gates](#quality-gates)
+- [Distribution](docs/package-distribution.md)
+
+## Featured mechanisms
+
+| Control | Interaction | Application
+| --- | --- | --- |
+| [Flux latch](https://brajesh31-dev.github.io/vesper-current-controls/#control-flux-latch) | Reversible magnetic pin | Boolean state |
+| [Counterbalance](https://brajesh31-dev.github.io/vesper-current-controls/#control-counterbalance) | Coupled opposing sweeps | Conserved allocation |
+| [Histogram chamber](https://brajesh31-dev.github.io/vesper-current-controls/#control-histogram-chamber) | Physical bin tokens | Bounded data inspection |
+| [Calibration cassette](https://brajesh31-dev.github.io/vesper-current-controls/#control-calibration-cassette) | Layered cartridge and lock | Atomic drafts, apply, undo and redo |
 
 ## Quick start
 
@@ -53,4 +70,4 @@ All stateful interactions are real within the demo: reset, undo, selection, nume
 
 Run all source checks with `node --test tests/*.test.mjs`. See [package distribution and release gates](docs/package-distribution.md) for local package source preparation and proposed short install names.
 
-See [contributing](CONTRIBUTING.md), [security](SECURITY.md), [artwork notice](NOTICE.md) and [MIT license](LICENSE).
+See [contributing](CONTRIBUTING.md), [community standards](CODE_OF_CONDUCT.md), [security](SECURITY.md), [artwork notice](NOTICE.md), [changelog](CHANGELOG.md) and [MIT license](LICENSE).
