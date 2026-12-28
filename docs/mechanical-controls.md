@@ -22,6 +22,12 @@ These modules are individually usable with no build step. Import the matching ES
 | Terminal pair | Choose distinct sockets, remove the connection | vesper-terminal-pair | source, destination: socket names or null |
 | Blueprint pin | Pointer/keyboard marker, save local text and coordinates, remove | vesper-blueprint-pin | x, y, annotation: saved snapshot or null |
 | Inspection crop | Change central image crop and create local PNG download | vesper-inspection-crop | percent/width/height or exportPrepared/width/height |
+| Preset cover | Lift cover, apply preset, customize, restore default | vesper-preset-cover | preset, intensity, damping, open |
+| Iris aperture | Adjust blade aperture using pointer or keyboard; restore 50% | vesper-iris-aperture | diameter, area as percentages |
+| Tally target | Record observed samples, compare expected count, undo/reset | vesper-tally-target | observed, target or null, difference or null |
+| Ratio gauge | Validated completed/total ratio and moving needle | vesper-ratio-gauge | completed, total, percent or null |
+| Week ticket | Select date and navigate real Monday-Sunday weeks | vesper-week-ticket | selected, start, end in ISO date format |
+| Relay cartridge order | Drag or use move buttons, restore initial sequence | vesper-relay-cartridge-order | order, selected or null |
 
 ## Example: receive a local measurement
 
