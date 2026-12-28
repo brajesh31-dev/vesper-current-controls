@@ -157,6 +157,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Box sizing press | Switch an actual specimen between content-box and border-box, then independently vary padding and border width. The physical dimensions respond as the CSS box model dictates, with measured outer and inner size shown. | vesper-box-sizing-press | boxSizing, padding, border, outerWidth, innerWidth |
 | Flex wrap carriage | Choose no wrap, wrap or wrap-reverse for five actual payloads in a width-adjustable flex layout. The illustrated pods move into additional rows without changing item order; the real CSS rule can be copied. | vesper-flex-wrap-carriage | wrap, width, rows |
 | Shape aperture | Choose circle, inset, diamond or hexagon to clip the same illustrated optical specimen using an actual CSS clip-path. Adjust an independent scale to reveal the selected shape without changing the original image. | vesper-shape-aperture | shape, amount, clipPath |
+| Flex load piston | Distribute free width between three real flex items. Independently set growth weights and narrow the housing; measured widths are taken directly from the items. | vesper-flex-load-piston | weights, width, itemWidths |
+| Grid flow tray | Switch an actual 3 by 3 layout between row and column placement; choose sparse or dense packing with an intentionally wide payload. No DOM reorder occurs. | vesper-grid-flow-tray | flow, dense, placements |
+| Width limit track | Adjust preferred, minimum and maximum width. A real CSS width constraint changes the illustrated carriage; crossing limits is prevented. | vesper-width-limit-track | minimum, preferred, maximum, actualWidth |
 
 ## Example: receive a local measurement
 
