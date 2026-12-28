@@ -1,0 +1,43 @@
+# Mechanical interactions and event contracts
+
+These modules are individually usable with no build step. Import the matching ES module before placing its custom element in a document. All events listed below bubble and cross the shadow boundary. Values describe the local demonstration, not a real electrical device.
+
+| Control | Input / reverse path | Event | Detail |
+| --- | --- | --- | --- |
+| Capsule sort | Drag the capsule to either station; destination buttons are accessible alternatives; return to bench | vesper-capsule-sort | station: station name or null |
+| Drawer inventory | Open/close the drawer; selected items persist while closed; clear | vesper-drawer-inventory | open, selected: string array |
+| Turret mode | Native radio group; arrow keys change the selected mode | vesper-turret-mode | mode, index |
+| Lens inspect | Pointer or keys move the lens; change magnification; center | vesper-lens-inspect | x, y: percent coordinates; zoom |
+| Proof stamp | Approve the current nonempty note; edit invalidates approval; remove approval | vesper-proof-stamp | approved, revision |
+| Hook menu | Press to open, choose an action or Escape; focus returns to latch | vesper-hook-menu | mark: string or null |
+| Relay acknowledge | Supply a local status, then acknowledge; a changed status clears acknowledgement | vesper-relay-acknowledge | status, acknowledged, resolved |
+| Caliper fit | Adjust jaw with keyboard or pointer, enter target; fit target | vesper-caliper-fit | gap, target (or null), clearance (or null), measured in mm |
+| Chronometer lap | Start/pause/resume, mark up to five cumulative lap readings, reset | vesper-chronometer-lap | running, elapsed, laps, measured in ms |
+| Punch register | Select part and quantity, punch, undo or clear | vesper-punch-register | records: part/quantity objects; total |
+| Spool sequence | Add up to eight colors; undo or clear | vesper-spool-sequence | sequence: array of color names |
+| Shield preview | Mask fictional fields individually or all; reveal original placeholders | vesper-shield-preview | hidden: boolean array; preview: string array |
+
+## Example: receive a local measurement
+
+```html
+<script type="module" src="./controls/caliper-fit.mjs"></script>
+<vesper-caliper-fit></vesper-caliper-fit>
+<script>
+  document.querySelector('vesper-caliper-fit').addEventListener(
+    'vesper-caliper-fit',
+    ({ detail }) => {
+      // A null target means validation failed.
+      if (detail.target !== null) {
+        console.log(detail.gap, detail.clearance);
+      }
+    }
+  );
+</script>
+```
+
+## Integration boundaries
+
+- The components demonstrate local UI state and are not machine-control, safety-interlock, or security products.
+- Relay acknowledgement does not resolve a fault. Shield preview illustrates masking fictional text; it is not a redaction or confidentiality guarantee.
+- Use an application's own validation and persistence when using event details for actual business actions.
+- The gallery tests demonstrate individual browser operations; do not infer full accessibility certification from them.
