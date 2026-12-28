@@ -16,6 +16,12 @@ These modules are individually usable with no build step. Import the matching ES
 | Punch register | Select part and quantity, punch, undo or clear | vesper-punch-register | records: part/quantity objects; total |
 | Spool sequence | Add up to eight colors; undo or clear | vesper-spool-sequence | sequence: array of color names |
 | Shield preview | Mask fictional fields individually or all; reveal original placeholders | vesper-shield-preview | hidden: boolean array; preview: string array |
+| Detent lock | Move illustrated lever to disable or enable local setting editing | vesper-detent-lock | locked, value or null |
+| Keyframe carriage | Scrub, select a named sample stage or step forward/back | vesper-keyframe-carriage | frame: 0–3, stage |
+| Archive canister | Archive selected sample records, open lid, restore one/all | vesper-archive-canister | available, archived: string arrays |
+| Terminal pair | Choose distinct sockets, remove the connection | vesper-terminal-pair | source, destination: socket names or null |
+| Blueprint pin | Pointer/keyboard marker, save local text and coordinates, remove | vesper-blueprint-pin | x, y, annotation: saved snapshot or null |
+| Inspection crop | Change central image crop and create local PNG download | vesper-inspection-crop | percent/width/height or exportPrepared/width/height |
 
 ## Example: receive a local measurement
 
