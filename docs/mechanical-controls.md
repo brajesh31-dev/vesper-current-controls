@@ -94,6 +94,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Path traveler | Navigate a small local directory hierarchy using genuine ancestor buttons and contained destinations. Return through the path rather than merely switching a visual tab. | vesper-path-traveler | path: string array, current: string, children: string array |
 | Editor crossbar | Resize the actual multiline editor vertically using the moving crossbar, or a native keyboard-operable height control. Text remains intact throughout. | vesper-editor-crossbar | height, value |
 | Fit specimen | Change the actual object-fit of a raster specimen inside a fixed frame. Contain, cover and fill have visibly different results; the lens frame follows the specimen orientation. | vesper-fit-specimen | fit, aspect |
+| Selection jaw | Select a range of actual editable text with the pointer or keyboard. The brass jaws track selection length, enabling an exact local copy or a selection-only uppercase transformation. | vesper-selection-jaw | start, end, text, selected, copied (on success) |
+| Replace shuttle | Find literal text, replace the first or every case-sensitive match, and undo the last actual edit. An empty search or unsuccessful match never changes source. | vesper-replace-shuttle | source, match, replacement, count, changed |
+| Validation tower | Review a three-field local form. The illuminated marker reflects the number of valid fields; error-summary links focus the precise invalid field, and correcting it updates the summary. | vesper-validation-tower | valid, errors: object, record (only valid) |
 
 ## Example: receive a local measurement
 
