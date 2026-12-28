@@ -130,6 +130,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Direction tablet | Change the actual text direction of a mixed-language specimen and independently choose logical start, center or end alignment. Auto direction follows the first strong character; source text is never reordered. | vesper-direction-tablet | direction, alignment, text |
 | Storage scale | Convert a nonnegative byte count to decimal SI or binary IEC storage units using their correct bases. Auto chooses the largest supported unit, and explicit units keep the original byte count intact. | vesper-storage-scale | valid, bytes, system, unit, converted |
 | Shift clock | Calculate the real duration between two local clock times. For overnight shifts, explicitly add the next calendar day; subtract an optional break, reject impossible order or break, and preserve both entered times. | vesper-shift-clock | valid, start, end, overnight, breakMinutes, durationMinutes, netMinutes |
+| Indent press | Indent or outdent the selected complete lines in an editable local text area. The selected width is explicit; Undo restores both exact prior text and selection. Unselected lines remain unchanged. | vesper-indent-press | text, indentation, selectionStart, selectionEnd |
+| Font specimen | Preview actual system serif, sans-serif or monospace typography with independent weight and size. All choices apply to the exact editable specimen; no external fonts are downloaded. | vesper-font-specimen | family, weight, size, text |
+| Autosize spring | Let a real editable text area grow with its content between a bounded minimum and maximum height. Disable automatic sizing to hold its current height; re-enabling recalculates without changing the text. | vesper-autosize-spring | auto, height, text, overflow |
 
 ## Example: receive a local measurement
 
