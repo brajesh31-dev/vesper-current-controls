@@ -28,6 +28,12 @@ These modules are individually usable with no build step. Import the matching ES
 | Ratio gauge | Validated completed/total ratio and moving needle | vesper-ratio-gauge | completed, total, percent or null |
 | Week ticket | Select date and navigate real Monday-Sunday weeks | vesper-week-ticket | selected, start, end in ISO date format |
 | Relay cartridge order | Drag or use move buttons, restore initial sequence | vesper-relay-cartridge-order | order, selected or null |
+| Selector fieldset | Choose a display mode, edit only its enabled setting | vesper-selector-fieldset | mode, setting |
+| Report clip | Select notes, preview and copy text, clear | vesper-report-clip | notes, text |
+| Coupled tracks | Change two positions independently or with a conserved linked delta | vesper-coupled-tracks | positions, linked |
+| Pendulum motion | Choose timing/easing, play/stop explicit preview or skip | vesper-pendulum-motion | duration in ms, easing, reduced, status |
+| Recurrence plate | Select weekday pattern and start date, calculate next four dates locally | vesper-recurrence-plate | weekdays, start or null, dates |
+| Threshold filter | Filter supplied local readings with inclusive numeric comparison | vesper-threshold-filter | threshold, relation, readings |
 
 ## Example: receive a local measurement
 
