@@ -28,7 +28,7 @@ Open `http://localhost:8000/` or directly import an individual module into your 
 <vesper-flux-latch></vesper-flux-latch>
 ```
 
-See each gallery specimen's Implementation disclosure for its custom element and module.
+See each gallery specimen's Implementation disclosure for its custom element, standalone module, and a direct fragment link. For example, [open Coupled Tracks](https://brajesh31-dev.github.io/vesper-current-controls/#control-coupled-tracks).
 
 ## Architecture
 
