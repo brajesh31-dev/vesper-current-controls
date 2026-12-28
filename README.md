@@ -1,19 +1,54 @@
 # Vesper Current Controls
 
-A work-in-progress independent interactive control library: a hand-inked energy workshop with turquoise magnetic fields and vermilion recoil. Each control performs a concrete application action and uses articulated energy or mechanical artwork to communicate its state. The gallery is for trying actual controls, not screenshots.
+A hand-inked magnetic energy workshop with original turquoise, copper and vermilion mechanics. A control library designed around actual application state, articulated moving artwork and native input semantics, not static screenshots.
 
-Target: 233 controls. The inventory lists only implemented controls. Every file is self-contained, with zero runtime dependencies, native input semantics, explicit labels and motion preferences. Images are original artwork; no third-party code or assets were incorporated.
+**[Try the live interactive gallery](https://brajesh31-dev.github.io/vesper-current-controls/)** · [Design](docs/design.md) · [Integration](docs/integration.md) · [Accessibility](docs/accessibility.md) · [Testing](docs/testing.md)
 
-## Use locally
+## What is included
 
-Serve this directory with `python -m http.server 8000` and open `http://localhost:8000/`. Individual custom element modules appear in `controls/`; use the usage snippets on each gallery entry. No build step. No npm release is claimed before actual verification.
+- Standalone `vesper-*` ES modules in `controls/` (one file per component).
+- Original transparent WebP layers in `assets/`, embedded in standalone modules.
+- Searchable, categorized living gallery with bounded controls, input validation, reversible actions and real local file operations.
+- GitHub Actions source checking and GitHub Pages deployment.
+
+**Development target: 233 distinct controls.** This is an in-progress library; the live gallery lists only currently implemented controls. The package install and registry release gate is separate from a working Pages deployment.
+
+## Quick start
+
+No runtime dependencies or build step. Clone the repository and serve it locally with:
+
+```sh
+python -m http.server 8000
+```
+
+Open `http://localhost:8000/` or directly import an individual module into your application:
+
+```html
+<script type="module" src="./controls/flux-latch.mjs"></script>
+<vesper-flux-latch></vesper-flux-latch>
+```
+
+See each gallery specimen's Implementation disclosure for its custom element and module.
+
+## Architecture
+
+```text
+Native input / gesture → control state → artwork choreography
+                               │
+                               ├─ accessible state and status
+                               └─ composed custom event → consumer application
+```
+
+All stateful interactions are real within the demo: reset, undo, selection, numeric calculation, actual local files, clipboard and downloads. Production device action or authentication is outside the library scope. Sound is optional and off by default; the audition uses an original, nonmusical synthesized noise click.
 
 ## Quality gates
 
-- Real keyboard, mouse and touch operation; appropriate native inputs.
-- Opposite state reverses the mechanism, not just the text.
-- No sound without opt-in. Reduced motion preserves the end state.
-- Browser interaction, mobile and reduced-motion tests prior to release.
-- Per-control source package and umbrella package, verified before release.
+- Native keyboard, pointer and touch entry points where appropriate.
+- Mechanism reverses from its current state.
+- Reduced-motion support without missing state information.
+- Static and live browser tests, mobile verification prior to release.
+- Individually usable and umbrella distribution verified before publication.
 
-See [Design notes](docs/design.md) for the original visual language. MIT license for original code.
+Run the source suite with `node --test tests/source.test.mjs`.
+
+See [contributing](CONTRIBUTING.md), [security](SECURITY.md), [artwork notice](NOTICE.md) and [MIT license](LICENSE).
