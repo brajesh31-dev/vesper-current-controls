@@ -55,6 +55,21 @@ These modules are individually usable with no build step. Import the matching ES
 | Bead quota | Select up to three individual beads, remove or clear | vesper-bead-quota | selected, remaining |
 | Revision compare | Compute a real short-line LCS diff, toggle changes-only | vesper-revision-compare | valid, rows, added, removed, changesOnly (when valid) |
 | Tape scroll | Synchronize actual viewport scroll and percentage slider | vesper-tape-scroll | percentage, scrollTop, maxScroll |
+| Density jaws | Change actual grid column count | vesper-density-jaws | columns, rows |
+| Matrix transpose | Transpose and restore actual sample matrix | vesper-matrix-transpose | transposed, matrix |
+| Match loupe | Literal local text matches and highlight count | vesper-match-loupe | query, matchCase, count |
+| Sample keypad | Fictional keypad entry, backspace and clear; no persistence, no verification | vesper-sample-keypad | length, complete |
+| Focus contour | Adjust actual focus outline and activation count | vesper-focus-contour | width, offset, activations |
+| Space blotter | Normalize whitespace and choose outer trim | vesper-space-blotter | normalized, removed, trim |
+| Column shutter | Hide optional table columns and restore | vesper-column-shutter | columns |
+| Filter bypass | Multi-facet local record filtering using intersection or union | vesper-filter-bypass | material, status, rule, records |
+| Ticket review | Validate local draft, review snapshot, confirm/cancel/reset | vesper-ticket-review | draft, confirmed |
+| Batch clipboard | Check individual or all records, mark selection, undo | vesper-batch-clipboard | records, selected, canUndo |
+| Viewport clamp | Drag or arrow keys/Home/End; three preset widths | vesper-viewport-clamp | width: CSS pixels |
+| CSV spool | Parse quoted/escaped CSV, reject malformed shape, restore | vesper-csv-spool | valid, headers, rows or error/pending |
+| Grouping rail | Radio grouping by material/status/unified; stable membership | vesper-grouping-rail | groupBy, groups |
+| Rounding dial | Decimal slider and direction; signed finite value; reset | vesper-rounding-dial | valid, input, decimals, mode, result, formatted |
+| Swatch fan | Select/edit color token, exact CSS copy, reset | vesper-swatch-fan | name, color, css, colors |
 
 ## Example: receive a local measurement
 
