@@ -14,7 +14,7 @@ The output directory must not exist; this protects existing release artifacts. E
 | Individual module | `npm install @brajesh31-dev/vesper-flux-latch` | `import "@brajesh31-dev/vesper-flux-latch"` |
 | Umbrella | `npm install @brajesh31-dev/vesper-current-controls` | `import "@brajesh31-dev/vesper-current-controls/flux-latch"` |
 
-The package source names are candidates, not a claim that these versions are available in either registry.
+The package source names are candidates, not a claim that these versions are available in either registry. See the [verified candidate checkpoint](release-checkpoint.md) for actual offline archive and installation results.
 
 ## Release checks
 
