@@ -112,6 +112,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Middle shutter | Shorten a displayed label to a bounded number of graphemes while retaining its start, end, or both. The original text is preserved and the full label can be revealed without altering the saved limit. | vesper-middle-shutter | original, displayed, limit, placement, expanded, graphemes |
 | Grapheme reservoir | Count user-perceived characters with actual Unicode grapheme segmentation rather than bytes or code units. Adjust the budget and explicitly trim to its boundary without splitting an emoji sequence; undo restores the exact previous text. | vesper-grapheme-reservoir | graphemes, budget, remaining, text |
 | Record elevator | Jump to a named record inside a real bounded scrollable list, with keyboard or native selection. Direct scrolling synchronizes the nearest record and the mechanical lift without changing record order. | vesper-record-elevator | index, selected, scrollTop |
+| Comparison rack | Select two distinct sample records and compare their actual mass, count and material. Differences are signed relative to the first record; swap reverses the comparison without changing the data. | vesper-comparison-rack | left, right, differences, valid |
+| Type caliper | Adjust actual CSS letter spacing and word spacing independently, including slight negative tracking. The illustrated caliper shifts with tracking while the editable specimen remains unchanged. | vesper-type-caliper | letterSpacing, wordSpacing, text |
+| Entity press | Preview HTML entity encoding for literal text and copy the exact encoded value. The preview is always rendered as plain text; no markup is interpreted or executed. The original text remains editable. | vesper-entity-press | original, encoded, copied (on success) |
 
 ## Example: receive a local measurement
 
