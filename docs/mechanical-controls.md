@@ -46,6 +46,15 @@ These modules are individually usable with no build step. Import the matching ES
 | Chroma vessel | Set RGB channels and produce exact hex | vesper-chroma-vessel | red, green, blue, hex |
 | Month register | Select date using calendar/keyboard with bounded month navigation | vesper-month-register | date |
 | Linkage accordion | Open real sections, exclusive or multiple, close all | vesper-linkage-accordion | exclusive, open |
+| Dedup rack | Stable first-occurrence line deduplication, case option | vesper-dedup-rack | unique, removed, ignoreCase |
+| Collation wheel | Sort actual sample names with Intl.Collator | vesper-collation-wheel | locale, descending, names |
+| Fraction disk | Reduce a valid nonnegative integer fraction | vesper-fraction-disk | numerator, denominator, reduced |
+| Document seal | Check local document name, MIME, size; select/remove | vesper-document-seal | file metadata or null, accepted |
+| Hammer pattern | Explicit opt-in to original mechanical noise clicks, stop/mute | vesper-hammer-pattern | enabled, status |
+| Flow nozzle | Choose real text wrapping CSS mode | vesper-flow-nozzle | mode, whiteSpace, overflowWrap |
+| Bead quota | Select up to three individual beads, remove or clear | vesper-bead-quota | selected, remaining |
+| Revision compare | Compute a real short-line LCS diff, toggle changes-only | vesper-revision-compare | valid, rows, added, removed, changesOnly (when valid) |
+| Tape scroll | Synchronize actual viewport scroll and percentage slider | vesper-tape-scroll | percentage, scrollTop, maxScroll |
 
 ## Example: receive a local measurement
 
