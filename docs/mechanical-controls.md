@@ -37,6 +37,15 @@ These modules are individually usable with no build step. Import the matching ES
 | Lookup tag | Filter, keyboard or pointer select a specimen, clear | vesper-lookup-tag | selected or null |
 | Register edit | Edit sample quantities, save validated draft or discard | vesper-register-edit | saved, draft or null, dirty |
 | Trace nib | Draw local pointer/keyboard strokes; undo or clear | vesper-trace-nib | strokes: arrays of canvas x/y points |
+| Case die | Transform exact local input and copy output; restore original mode | vesper-case-die | mode, original, transformed |
+| Jumper logic | Set two Boolean inputs and calculate an actual AND/OR/XOR result | vesper-jumper-logic | a, b, operation, result |
+| Draft lockbox | Select two in-memory slots, save/restore/erase snapshots | vesper-draft-lockbox | open, selected, occupied, draft |
+| Currency drum | Format supplied amount using currency locale (not exchange) | vesper-currency-drum | amount or null, currency, formatted |
+| Byte reservoir | Measure actual UTF-8 byte size and compare limit | vesper-byte-reservoir | bytes, limit, over |
+| Zone clock | Convert explicit UTC timestamp into selected IANA zone | vesper-zone-clock | utc or null, zone, formatted |
+| Chroma vessel | Set RGB channels and produce exact hex | vesper-chroma-vessel | red, green, blue, hex |
+| Month register | Select date using calendar/keyboard with bounded month navigation | vesper-month-register | date |
+| Linkage accordion | Open real sections, exclusive or multiple, close all | vesper-linkage-accordion | exclusive, open |
 
 ## Example: receive a local measurement
 
