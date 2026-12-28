@@ -76,6 +76,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Line cassette | Join actual source lines with delimiter, preserve/skip empties, reset | vesper-line-cassette | delimiter, skipEmpty, lines, result |
 | Spacing caliper | Actual CSS row/column gaps, linked or independent, reset | vesper-spacing-caliper | rowGap, columnGap, linked |
 | Slide orientation | Actual reversible CSS rotation and independent mirror booleans | vesper-slide-orientation | angle, mirrorHorizontal, mirrorVertical |
+| Chart brush | Drag/keyboard moves conserved interval; native endpoints; actual subset/mean | vesper-chart-brush | start, end, samples, mean |
+| Slide carousel | Swipe art or native controls, actual note/position, bounded and reversible | vesper-slide-carousel | index, label, note |
+| Format magazine | Roving toolbar focus, click/Space activate one actual format, reset | vesper-format-magazine | mode, text |
 
 ## Example: receive a local measurement
 
