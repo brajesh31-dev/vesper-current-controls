@@ -160,6 +160,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Flex load piston | Distribute free width between three real flex items. Independently set growth weights and narrow the housing; measured widths are taken directly from the items. | vesper-flex-load-piston | weights, width, itemWidths |
 | Grid flow tray | Switch an actual 3 by 3 layout between row and column placement; choose sparse or dense packing with two spanning payloads aligned to the flow. No DOM reorder occurs. | vesper-grid-flow-tray | flow, dense, placements |
 | Width limit track | Adjust preferred, minimum and maximum width. A real CSS width constraint changes the illustrated carriage; crossing limits is prevented. | vesper-width-limit-track | minimum, preferred, maximum, actualWidth |
+| Sticky bracket | Slide an actual sticky header within a bounded scroll specimen. Select a top offset or disable sticking; the physical bracket follows real scrolling and returns to its initial position. | vesper-sticky-bracket | enabled, offset, scrollTop, observedTop |
+| Detent quantizer | Convert a raw signed quantity into the nearest, lower or upper multiple of a chosen positive step. The pointer moves to the resulting quantized value; source and signed rounding error remain visible. | vesper-detent-quantizer | raw, step, method, value, error |
+| Radix register | Enter a bounded nonnegative decimal integer, then read its real binary, octal, decimal or hexadecimal representation. Switching base preserves the same number; the register and copy value show the exact converted digits. | vesper-radix-register | value, base, digits, valid |
 
 ## Example: receive a local measurement
 
