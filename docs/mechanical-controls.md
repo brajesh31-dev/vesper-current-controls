@@ -175,6 +175,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Price balance | Compare two actual purchase prices per 100 g using integer cents and gram quantities. The specimen weights indicate the less expensive option, ties are exact, and invalid or zero masses are rejected. | vesper-price-balance | priceA, gramsA, priceB, gramsB, unitA, unitB, cheaper |
 | Type tally | Count actual Unicode word-like segments in an editable inscription, toggle exact case sensitivity, and inspect the five most frequent words. Type slugs rise in proportion to real frequency; ties preserve first occurrence. | vesper-type-tally | words, unique, caseSensitive, frequency |
 | Normalization rack | Normalize five actual signed numeric readings to the interval zero to one. The moving tokens track the normalized values, reversed order is available, and equal readings are explicitly mapped to zero. | vesper-normalization-rack | values, minimum, maximum, normalized, reversed |
+| Hysteresis relay | Drive a simulated state with two strictly ordered thresholds. The relay closes at the upper threshold and opens at the lower threshold; readings between them retain the previous state. Adjust either boundary without crossing, then reset. | vesper-hysteresis-relay | reading, lower, upper, closed |
+| Histogram chamber | Enter six bounded readings and inspect their actual distribution across four fixed bins. Tokens move between engraved chambers; select a bin to inspect member readings, or copy exact bin counts. | vesper-histogram-chamber | values, counts, selected, members |
+| Interpolation sight | Set two independent endpoint readings and slide the sight across the actual interpolated line. The cursor follows the generated SVG line, endpoint reversal preserves the sampled value, and the exact reading can be copied. | vesper-interpolation-sight | start, end, position, value |
 
 ## Example: receive a local measurement
 
