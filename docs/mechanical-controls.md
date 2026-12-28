@@ -82,6 +82,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Tab dock | Native tab semantics, arrows, Delete, close/restore exact position; reset | vesper-tab-dock | open, active, canRestore |
 | JSON lens | Parse local object/array, choose path to depth2, typed exact preview | vesper-json-lens | valid, path, value, type or message |
 | Note popover | Native light-dismiss contextual note, Escape, pin/unpin local state | vesper-note-popover | open, pinned |
+| Workslot rail | Valid contiguous slots, unavailable time excluded, drag/keyboard start and length, reset | vesper-workslot-rail | start, end, duration, available |
+| Blend plate | Actual alpha and CSS blend mode using independent original raster layers | vesper-blend-plate | opacity, mode |
+| Record drawer | Illustrated handle/row button expand associated actual detail row, multiple open, close all | vesper-record-drawer | open: ordered specimen names |
 
 ## Example: receive a local measurement
 
