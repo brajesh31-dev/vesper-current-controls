@@ -28,6 +28,8 @@ Open `http://localhost:8000/` or directly import an individual module into your 
 <vesper-flux-latch></vesper-flux-latch>
 ```
 
+To enumerate every available module, category, documented purpose and literal event name, run `node scripts/control-catalog.mjs` (or add `--json` for an application-readable inventory).
+
 See each gallery specimen's Implementation disclosure for its custom element, standalone module, and a direct fragment link. For example, [open Coupled Tracks](https://brajesh31-dev.github.io/vesper-current-controls/#control-coupled-tracks).
 
 ## Architecture
