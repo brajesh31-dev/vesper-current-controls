@@ -172,6 +172,9 @@ These modules are individually usable with no build step. Import the matching ES
 | Layer register | Choose a specimen and bring it forward or backward in the actual overlapping layer stack. The physical cartridges have real CSS z-index values; restore order or copy the exact index map. | vesper-layer-register | order, indices, selected |
 | Slice ruler | Select a bounded start and exclusive end in editable text and extract a real Unicode grapheme range without splitting emoji or combining marks. The copper bracket tracks the actual selected span; copy or reset. | vesper-slice-ruler | text, start, end, selection |
 | Chromatic mixer | Blend two selected colors with an exact weighted interpolation in encoded sRGB channels. The optical filter visibly shifts between the endpoints, swap preserves the mixture, and copy yields the computed hex color. | vesper-chromatic-mixer | first, second, weight, hex |
+| Price balance | Compare two actual purchase prices per 100 g using integer cents and gram quantities. The specimen weights indicate the less expensive option, ties are exact, and invalid or zero masses are rejected. | vesper-price-balance | priceA, gramsA, priceB, gramsB, unitA, unitB, cheaper |
+| Type tally | Count actual Unicode word-like segments in an editable inscription, toggle exact case sensitivity, and inspect the five most frequent words. Type slugs rise in proportion to real frequency; ties preserve first occurrence. | vesper-type-tally | words, unique, caseSensitive, frequency |
+| Normalization rack | Normalize five actual signed numeric readings to the interval zero to one. The moving tokens track the normalized values, reversed order is available, and equal readings are explicitly mapped to zero. | vesper-normalization-rack | values, minimum, maximum, normalized, reversed |
 
 ## Example: receive a local measurement
 
